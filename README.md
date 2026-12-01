@@ -1,6 +1,6 @@
 # Personal Data Science Portfolio
 
-Welcome to my personal portfolio repository! This project showcases my journey in Information Technology and Data Science, including my technical skills, academic background and practical projects.
+Welcome to my personal portfolio repository! This showcases my journey in Information Technology and Data Science, including my technical skills, academic background and practical projects.
 
 ## About Me
 
@@ -77,7 +77,7 @@ Currently pursuing
 
 My portfolio website brings together my background, technical skills and completed projects.
 
-**Explore my portfolio:** [Insert your GitHub Pages website URL here]
+**Explore my portfolio:** https://leagomosupi.github.io/portfolio/
 
 ## Contact
 
